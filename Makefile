@@ -1,4 +1,4 @@
-.PHONY: all build build-release install install-release clean test check fmt lint run demo release ensure-git-cliff
+.PHONY: all build build-release install clean test check fmt lint run demo release ensure-git-cliff
 
 LEVEL ?= minor
 GIT_CLIFF_VERSION ?= 2.13.1
@@ -14,12 +14,8 @@ build:
 build-release:
 	cargo build --release
 
-# Install debug binary to ~/.cargo/bin
-install:
-	CARGO_INCREMENTAL=0 cargo install --path . --locked --bins --debug --force
-
 # Install release binary to ~/.cargo/bin
-install-release:
+install:
 	CARGO_INCREMENTAL=0 cargo install --path . --locked --bins --force
 
 # Clean build artifacts

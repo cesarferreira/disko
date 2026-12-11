@@ -84,7 +84,7 @@ disko --help
 ```bash
 git clone https://github.com/cesarferreira/disko
 cd disko
-make install-release
+make install
 ```
 
 </details>
@@ -426,7 +426,7 @@ let tree = handle.join().unwrap()?;
 make            # check, build, test
 make test       # nextest + doctests, or cargo test if nextest is not installed
 make lint       # rustfmt + clippy -D warnings
-make install    # debug build into ~/.cargo/bin
+make install    # install the release build into ~/.cargo/bin
 make release    # bump, changelog, tag, publish (LEVEL=patch|minor|major)
 ```
 
